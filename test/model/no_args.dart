@@ -1,0 +1,3 @@
+class NoArgs {
+  const NoArgs();
+}
